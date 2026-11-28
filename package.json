@@ -1,0 +1,15 @@
+{
+  "name": "odisha-vidyaquest",
+  "version": "1.0.0",
+  "description": "Gamified Learning Platform for Rural Education - Government of Odisha (SIH Full-Stack Solution)",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test": "node --test server/tests/api.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

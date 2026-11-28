@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .card-surface {
+    @apply bg-white rounded-2xl border border-slate-200/80 shadow-sm;
+  }
+}
+
+.low-bandwidth * {
+  animation: none !important;
+  transition: none !important;
+}
